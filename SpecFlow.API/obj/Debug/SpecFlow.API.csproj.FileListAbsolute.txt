@@ -1,0 +1,17 @@
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\SpecFlow.API.dll.config
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\SpecFlow.API.dll
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\SpecFlow.API.pdb
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\Newtonsoft.Json.dll
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\nunit.framework.dll
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\RestSharp.dll
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\System.ValueTuple.dll
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\TechTalk.SpecFlow.dll
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\Newtonsoft.Json.xml
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\nunit.framework.pdb
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\nunit.framework.xml
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\bin\Debug\RestSharp.xml
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\obj\Debug\SpecFlow.API.csproj.CoreCompileInputs.cache
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\obj\Debug\SpecFlow.API.csproj.CopyComplete
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\obj\Debug\SpecFlow.API.dll
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\obj\Debug\SpecFlow.API.pdb
+D:\SpecFlow-API\SpecFlowSol\SpecFlow.API\obj\Debug\SpecFlow.API.csprojAssemblyReference.cache
